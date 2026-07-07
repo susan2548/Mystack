@@ -8,6 +8,9 @@ export const mainStyles = StyleSheet.create({
     fontSize: 28,
     fontWeight: 'bold',
     color: '#07F',
+    backgroundColor: '#CCC',
+    textAlign: 'center',
+    padding: 20
   },
   header: {
     flexDirection: 'row',
